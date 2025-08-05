@@ -1,0 +1,101 @@
+:root {
+  /* Background */
+  --background:          #09090b;
+  --background-card:     #111113;
+  --background-inset:    #18181b;
+  --background-elevated: #1c1c20;
+  --background-hover:    #222228;
+
+  /* Borders */
+  --border:              #232329;
+  --border-hover:        #2e2e36;
+  --border-focus:        oklch(84.1% 0.238 128.85);
+  --border-subtle:       #1a1a1f;
+
+  /* Foreground */
+  --foreground:          #f4f4f5;
+  --foreground-muted:    #a1a1aa;
+  --foreground-faint:    #71717a;
+  --foreground-ghost:    #52525b;
+
+  /* Primary — green */
+  --primary:             oklch(84.1% 0.238 128.85);
+  --primary-hover:       oklch(76% 0.22 130);
+  --primary-muted:       oklch(84.1% 0.238 128.85 / 0.15);
+  --primary-foreground:  #000000;
+
+  /* Semantic */
+  --success:             #34d399;
+  --success-muted:       rgba(52, 211, 153, 0.15);
+  --warning:             #fbbf24;
+  --warning-muted:       rgba(251, 191, 36, 0.1);
+  --danger:              #f87171;
+  --danger-dark:         #dc2626;
+  --info:                oklch(88% 0.19 135);
+
+  /* Grade colors */
+  --grade-a:             #34d399;
+  --grade-b:             #a3e635;
+  --grade-c:             #fbbf24;
+  --grade-d:             #fb923c;
+  --grade-e:             #f87171;
+  --grade-f:             #ef4444;
+  --grade-pass:          #34d399;
+  --grade-fail:          #f87171;
+
+  /* University colors */
+  --uio-bg:              rgba(248, 113, 113, 0.1);
+  --uio-fg:              #fca5a5;
+  --uio-border:          rgba(248, 113, 113, 0.2);
+  --ntnu-bg:             rgba(96, 165, 250, 0.1);
+  --ntnu-fg:             #93c5fd;
+  --ntnu-border:         rgba(96, 165, 250, 0.2);
+
+  /* Radii */
+  --radius-sm:           4px;
+  --radius-md:           6px;
+  --radius-lg:           8px;
+  --radius-xl:           12px;
+  --radius-2xl:          16px;
+  --radius-full:         9999px;
+
+  /* Spacing */
+  --space-0:             0px;
+  --space-1:             2px;
+  --space-2:             4px;
+  --space-3:             6px;
+  --space-4:             8px;
+  --space-5:             10px;
+  --space-6:             12px;
+  --space-8:             16px;
+  --space-10:            20px;
+  --space-12:            24px;
+  --space-16:            32px;
+  --space-20:            40px;
+
+  /* Typography */
+  --text-2xs:            10px;
+  --text-xs:             11px;
+  --text-sm:             12px;
+  --text-base:           13px;
+  --text-lg:             14px;
+  --text-xl:             16px;
+  --text-2xl:            20px;
+  --text-3xl:            24px;
+  --font-sans:           "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono:           "SF Mono", "Fira Code", "Cascadia Code", monospace;
+  --leading-tight:       1.3;
+  --leading-normal:      1.5;
+  --leading-relaxed:     1.65;
+
+  /* Shadows */
+  --shadow-sm:           0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md:           0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-lg:           0 4px 16px rgba(0, 0, 0, 0.4);
+
+  /* Transitions */
+  --transition-fast:     0.15s ease;
+  --transition-base:     0.2s ease;
+  --transition-slow:     0.3s ease;
+  --transition-spring:   0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}

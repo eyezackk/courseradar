@@ -1,0 +1,19 @@
+{
+  "name": "course-radar-backend",
+  "version": "1.0.0",
+  "description": "Local backend for the CourseRadar Chrome extension",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "dev": "node --env-file=.env --watch server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}

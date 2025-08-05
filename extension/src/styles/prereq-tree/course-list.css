@@ -1,0 +1,60 @@
+/* Dependency chain page: course list under the graph */
+.course-list {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8px;
+}
+
+.course-list-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: #141414;
+  border: 1px solid #1e1e1e;
+  border-radius: 8px;
+  transition: border-color 0.15s;
+}
+
+.course-list-item:hover {
+  border-color: #2a2a2a;
+}
+
+.course-list-item.current {
+  border-color: rgba(119, 221, 68, 0.4);
+  background: rgba(119, 221, 68, 0.06);
+}
+
+.course-code {
+  font-size: 12px;
+  font-weight: 700;
+  color: #a3e77a;
+  background: rgba(119, 221, 68, 0.1);
+  border: 1px solid rgba(119, 221, 68, 0.2);
+  border-radius: 4px;
+  padding: 2px 8px;
+  flex-shrink: 0;
+}
+
+.course-list-item.current .course-code {
+  background: #77dd44;
+  color: #000;
+  border-color: #88ee55;
+}
+
+.course-name {
+  font-size: 13px;
+  color: #999;
+}
+
+.course-list-item.current .course-name {
+  color: #ccc;
+}
+
+.course-level {
+  margin-left: auto;
+  font-size: 10px;
+  color: #555;
+  white-space: nowrap;
+}

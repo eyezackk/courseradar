@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CourseRadar: know the course before you sign up</title>
+    <meta name="description" content="A Chrome extension for UiO and NTNU course pages: summary, prerequisites, real grade stats, student reviews and a grade predictor." />
+    <link rel="icon" href="icon.png" />
+
+    <!-- Tailwind via the Play CDN: no build step, this page is just static files. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { primary: "oklch(84.1% 0.238 128.85)", ink: "#09090b", card: "#111113", line: "#232329" },
+            fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "sans-serif"] },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-ink text-zinc-300 antialiased font-sans">
+    <!-- Nav -->
+    <header class="mx-auto flex max-w-5xl items-center justify-between px-6 py-6">
+      <a href="#" class="flex items-center gap-3 font-semibold text-zinc-100">
+        <img src="icon.png" alt="" class="h-8 w-8 rounded-lg" />
+        CourseRadar
+      </a>
+      <nav class="flex gap-6 text-sm text-zinc-400">
+        <a href="#features" class="hover:text-zinc-100">Features</a>
+        <a href="#install" class="hover:text-zinc-100">Install</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="mx-auto max-w-5xl px-6 pb-24 pt-16 text-center">
+        <img src="icon.png" alt="CourseRadar icon: a cat in a graduation cap inside radar rings" class="mx-auto h-24 w-24 rounded-3xl shadow-2xl shadow-black" />
+        <h1 class="mx-auto mt-8 max-w-2xl text-balance text-4xl font-semibold tracking-tight text-zinc-50 sm:text-5xl">Know the course before you sign up.</h1>
+        <p class="mx-auto mt-5 max-w-xl text-lg text-zinc-400">
+          A Chrome extension for UiO and NTNU course pages. Open a course and get a plain-English summary, how hard it really is, what past students thought, and a grade estimate for you.
+        </p>
+        <div class="mt-8 flex justify-center gap-3">
+          <a href="#install" class="rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-black hover:opacity-90">Install it</a>
+          <a href="#features" class="rounded-full border border-line px-6 py-2.5 text-sm font-medium text-zinc-200 hover:border-zinc-600">What it does</a>
+        </div>
+
+        <div class="mt-16 flex justify-center">
+          <img src="demo.gif" alt="The popup walking through analysis, grades, reviews and predict" class="w-72 rounded-2xl border border-line shadow-2xl shadow-black" />
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="mx-auto max-w-5xl px-6 py-20">
+        <h2 class="text-2xl font-semibold text-zinc-50">What it does</h2>
+        <p class="mt-2 max-w-xl text-zinc-400">Everything shows up on the course page you're already reading.</p>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="rounded-2xl border border-line bg-card p-6">
+            <h3 class="font-medium text-zinc-100">Badges on the page</h3>
+            <p class="mt-2 text-sm text-zinc-400">A difficulty badge and a prerequisites badge appear next to the course title. Hover for average grade and pass rate.</p>
+          </article>
+          <article class="rounded-2xl border border-line bg-card p-6">
+            <h3 class="font-medium text-zinc-100">Analysis</h3>
+            <p class="mt-2 text-sm text-zinc-400">A short English summary, required versus recommended prerequisites, and key topics. Handy when the page is in Norwegian.</p>
+          </article>
+          <article class="rounded-2xl border border-line bg-card p-6">
+            <h3 class="font-medium text-zinc-100">Real grades</h3>
+            <p class="mt-2 text-sm text-zinc-400">Grade distribution per semester, pass rate over time and average grade. Difficulty is rated from the last three semesters.</p>
+          </article>
+          <article class="rounded-2xl border border-line bg-card p-6">
+            <h3 class="font-medium text-zinc-100">Student reviews</h3>
+            <p class="mt-2 text-sm text-zinc-400">Course evaluations translated to English: relevance, overall impression, difficulty and workload.</p>
+          </article>
+          <article class="rounded-2xl border border-line bg-card p-6">
+            <h3 class="font-medium text-zinc-100">Grade predictor</h3>
+            <p class="mt-2 text-sm text-zinc-400">Tell it which courses you've taken and how you did. It estimates your likely grade using that course's actual statistics.</p>
+          </article>
+          <article class="rounded-2xl border border-line bg-card p-6">
+            <h3 class="font-medium text-zinc-100">Dependency chain</h3>
+            <p class="mt-2 text-sm text-zinc-400">See everything you need to have taken first, all the way down, as a graph.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Screens -->
+      <section class="mx-auto max-w-5xl px-6 py-12">
+        <div class="grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <figure><img src="screenshots/analysis.png" alt="Analysis tab" class="rounded-xl border border-line" /><figcaption class="mt-2 text-center text-xs text-zinc-500">Analysis</figcaption></figure>
+          <figure><img src="screenshots/grades.png" alt="Grades tab" class="rounded-xl border border-line" /><figcaption class="mt-2 text-center text-xs text-zinc-500">Grades</figcaption></figure>
+          <figure><img src="screenshots/reviews.png" alt="Reviews tab" class="rounded-xl border border-line" /><figcaption class="mt-2 text-center text-xs text-zinc-500">Reviews</figcaption></figure>
+          <figure><img src="screenshots/predict.png" alt="Predict tab" class="rounded-xl border border-line" /><figcaption class="mt-2 text-center text-xs text-zinc-500">Predict</figcaption></figure>
+        </div>
+        <figure class="mt-10">
+          <img src="screenshots/prereq-tree.png" alt="Dependency chain graph" class="rounded-xl border border-line" />
+          <figcaption class="mt-2 text-center text-xs text-zinc-500">Dependency chain</figcaption>
+        </figure>
+      </section>
+
+      <!-- Install -->
+      <section id="install" class="mx-auto max-w-3xl px-6 py-24">
+        <h2 class="text-2xl font-semibold text-zinc-50">Install</h2>
+        <p class="mt-2 text-zinc-400">Two parts: a small backend that talks to the AI, and the extension. You need Node 20.6+ and an API key from Anthropic or OpenRouter.</p>
+
+        <ol class="mt-10 space-y-10">
+          <li class="flex gap-5">
+            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-black">1</span>
+            <div class="min-w-0 flex-1">
+              <h3 class="font-medium text-zinc-100">Get the code</h3>
+              <p class="mt-1 text-sm text-zinc-400">Clone the repo or download it as a zip.</p>
+            </div>
+          </li>
+
+          <li class="flex gap-5">
+            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-black">2</span>
+            <div class="min-w-0 flex-1">
+              <h3 class="font-medium text-zinc-100">Start the backend</h3>
+              <pre class="mt-3 overflow-x-auto rounded-xl border border-line bg-card p-4 text-sm text-zinc-200"><code>cd backend
+npm install
+cp .env.example .env   # add your API key(s)
+npm start</code></pre>
+              <p class="mt-3 text-sm text-zinc-400">It runs on <code class="text-zinc-200">localhost:3100</code>. With both keys set, Anthropic is tried first and OpenRouter is the fallback.</p>
+            </div>
+          </li>
+
+          <li class="flex gap-5">
+            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-black">3</span>
+            <div class="min-w-0 flex-1">
+              <h3 class="font-medium text-zinc-100">Load the extension</h3>
+              <p class="mt-1 text-sm text-zinc-400">
+                Open <code class="text-zinc-200">chrome://extensions</code>, switch on <em>Developer mode</em>, click <em>Load unpacked</em> and pick the <code class="text-zinc-200">extension/</code> folder.
+              </p>
+            </div>
+          </li>
+
+          <li class="flex gap-5">
+            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-black">4</span>
+            <div class="min-w-0 flex-1">
+              <h3 class="font-medium text-zinc-100">Open a course</h3>
+              <p class="mt-1 text-sm text-zinc-400">
+                Go to any course page on uio.no or ntnu.no, for example
+                <span class="break-all text-zinc-200">uio.no/studier/emner/matnat/ifi/IN5290</span>, and click the extension icon.
+              </p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="mt-14 rounded-2xl border border-line bg-card p-6 text-sm text-zinc-400">
+          <h3 class="font-medium text-zinc-100">Good to know</h3>
+          <ul class="mt-3 list-disc space-y-2 pl-5">
+            <li>The backend must be running, otherwise the popup shows errors.</li>
+            <li>Grades are read from the public Karakterweb course pages. It works for personal use, but it can break if they change their site.</li>
+            <li>Summaries are AI output. Check prerequisites against the official course page before relying on them.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-line">
+      <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-8 text-sm text-zinc-500">
+        <span class="flex items-center gap-2"><img src="icon.png" alt="" class="h-5 w-5 rounded" /> CourseRadar</span>
+        <span>Not affiliated with UiO, NTNU or Karakterweb.</span>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+/* Badges injected next to the course title on uio.no / ntnu.no. All classes are cc- prefixed so they can't clash with the host page. */
+.cc-badge-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 12px;
+  vertical-align: middle;
+  position: relative;
+  top: -2px;
+}
+.cc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  cursor: default;
+  line-height: 1.4;
+  position: relative;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.cc-badge:hover {
+  transform: translateY(-1px);
+}
+.cc-tooltip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) scale(0.95);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 999999;
+  white-space: nowrap;
+}
+.cc-badge:hover .cc-tooltip {
+  opacity: 1;
+  transform: translateX(-50%) scale(1);
+}
+.cc-tooltip-inner {
+  background: #18181b;
+  border: 1px solid #27272a;
+  border-radius: 10px;
+  padding: 10px 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35), 0 2px 8px rgba(0,0,0,0.2);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  color: #a1a1aa;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cc-tooltip-inner::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #27272a;
+}
+.cc-tooltip-inner::before {
+  content: "";
+  position: absolute;
+  top: calc(100% - 1px);
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: #18181b;
+  z-index: 1;
+}
+.cc-tip-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.cc-tip-label {
+  color: #71717a;
+  font-size: 11px;
+}
+.cc-tip-value {
+  color: #f4f4f5;
+  font-weight: 600;
+  font-size: 12px;
+}
+.cc-tip-title {
+  color: #f4f4f5;
+  font-weight: 600;
+  font-size: 12px;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.cc-tip-pills {
+  display: flex;
+  gap: 2px;
+}
+.cc-tip-pill {
+  width: 14px;
+  height: 4px;
+  border-radius: 10px;
+  background: #27272a;
+}
+.cc-tip-pill.filled {
+  background: #77dd44;
+}
+.cc-tip-pill.filled.high {
+  background: #fbbf24;
+}
+.cc-tip-pill.filled.very-high {
+  background: #f87171;
+}
+.cc-tip-divider {
+  height: 1px;
+  background: #27272a;
+}
+
+/* Difficulty levels */
+.cc-badge--level-1 { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+.cc-badge--level-2 { background: #dbeafe; color: #1e40af; border: 1px solid #bfdbfe; }
+.cc-badge--level-3 { background: #fef9c3; color: #854d0e; border: 1px solid #fef08a; }
+.cc-badge--level-4 { background: #ffedd5; color: #9a3412; border: 1px solid #fed7aa; }
+.cc-badge--level-5 { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+
+/* Prerequisites */
+.cc-prereq-badge { background: #ede9fe; color: #5b21b6; border: 1px solid #ddd6fe; }
+.cc-tip-hint { color: #71717a; font-size: 11px; }
+

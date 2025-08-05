@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "CourseRadar",
+  "version": "1.0.0",
+  "description": "AI-powered course analysis for Norwegian university course pages",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "https://www.uio.no/*",
+    "https://www.ntnu.no/*",
+    "http://localhost:3100/*"
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "src/background/index.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.uio.no/studier/emner/*",
+        "https://www.ntnu.no/studier/emner/*"
+      ],
+      "js": ["src/content/badges.js", "src/content/autoBadges.js"],
+      "css": ["src/content/badges.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

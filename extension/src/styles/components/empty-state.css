@@ -1,0 +1,30 @@
+/* Empty state */
+.empty-state {
+  padding: var(--space-20) var(--space-8);
+  text-align: center;
+}
+
+.empty-svg {
+  width: 40px;
+  height: 40px;
+  color: var(--foreground-ghost);
+  margin-bottom: var(--space-8);
+  opacity: 0.6;
+}
+
+.empty-state p {
+  font-size: var(--text-base);
+  color: var(--foreground-faint);
+  line-height: var(--leading-relaxed);
+}
+
+.empty-state strong {
+  color: var(--foreground-muted);
+  font-weight: 600;
+}
+
+.empty-emoji {
+  font-size: 32px;
+  display: block;
+  margin-bottom: 8px;
+}

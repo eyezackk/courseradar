@@ -1,0 +1,20 @@
+/* Popup styles: tokens and base first, then reusable components, then page-specific rules. */
+@import "tokens.css";
+@import "base.css";
+
+@import "components/navbar.css";
+@import "components/card.css";
+@import "components/button.css";
+@import "components/spinner.css";
+@import "components/error-card.css";
+@import "components/empty-state.css";
+@import "components/badge.css";
+@import "components/difficulty-pills.css";
+@import "components/topic-tags.css";
+@import "components/stat-card.css";
+@import "components/score-ring.css";
+
+@import "pages/analysis.css";
+@import "pages/grades.css";
+@import "pages/reviews.css";
+@import "pages/predict.css";

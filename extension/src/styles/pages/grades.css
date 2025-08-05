@@ -1,0 +1,188 @@
+/* Semester Selector */
+.semester-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  margin-bottom: var(--space-8);
+}
+
+.sem-arrow {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-lg);
+  background: var(--background-card);
+  border: 1px solid var(--border);
+  color: var(--foreground-faint);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  padding: 0;
+}
+
+.sem-arrow svg {
+  width: 14px;
+  height: 14px;
+}
+
+.sem-arrow:hover {
+  background: var(--background-hover);
+  border-color: var(--border-hover);
+  color: var(--foreground-muted);
+}
+
+.sem-arrow:active {
+  transform: scale(0.93);
+}
+
+.sem-arrow.disabled {
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.sem-label {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--foreground);
+  min-width: 110px;
+  text-align: center;
+}
+
+/* Grade Chart (bar chart) */
+.chart-container {
+  background: var(--background-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8) var(--space-6) var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.grade-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: var(--space-3);
+  height: 130px;
+}
+
+.chart-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  max-width: 48px;
+  height: 100%;
+  position: relative;
+}
+
+.chart-val {
+  font-size: var(--text-2xs);
+  font-weight: 600;
+  color: var(--foreground-ghost);
+  margin-bottom: var(--space-2);
+  min-height: 14px;
+  font-family: var(--font-mono);
+}
+
+.chart-bar-wrap {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.chart-bar {
+  width: 100%;
+  min-height: 2px;
+  border-radius: var(--radius-md) var(--radius-md) var(--space-1) var(--space-1);
+  transition: height var(--transition-spring);
+}
+
+.chart-label {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--foreground-muted);
+  margin-top: var(--space-3);
+}
+
+.chart-pct {
+  font-size: var(--text-2xs);
+  color: var(--foreground-ghost);
+  margin-top: var(--space-1);
+  font-family: var(--font-mono);
+}
+
+/* Tooltips */
+.tooltip {
+  position: absolute;
+  background: var(--background-elevated);
+  color: var(--foreground);
+  font-size: var(--text-xs);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+  z-index: 20;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  border: 1px solid var(--border-hover);
+  box-shadow: var(--shadow-md);
+}
+
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--background-elevated);
+}
+
+.chart-col:hover .tooltip {
+  opacity: 1;
+}
+
+/* Grade Stats */
+.grade-stats {
+  display: flex;
+  gap: var(--space-3);
+}
+
+/* Pass Rate Sparkline */
+.pass-rate-chart {
+  width: 100%;
+}
+
+.sparkline-svg {
+  width: 100%;
+  height: auto;
+}
+
+.sparkline-dot {
+  cursor: default;
+}
+
+.sparkline-tooltip {
+  fill: var(--background-elevated);
+  stroke: var(--border-hover);
+  stroke-width: 0.5;
+  pointer-events: none;
+}
+
+.sparkline-tooltip-text {
+  fill: var(--foreground);
+  font-size: 9px;
+  pointer-events: none;
+}
+
+.chart-empty {
+  color: var(--foreground-ghost);
+  font-size: var(--text-sm);
+  text-align: center;
+}

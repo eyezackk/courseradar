@@ -1,0 +1,23 @@
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-4);
+  border-radius: var(--radius-full);
+  font-size: var(--text-2xs);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.badge.uio {
+  background: var(--uio-bg);
+  color: var(--uio-fg);
+  border: 1px solid var(--uio-border);
+}
+
+.badge.ntnu {
+  background: var(--ntnu-bg);
+  color: var(--ntnu-fg);
+  border: 1px solid var(--ntnu-border);
+}

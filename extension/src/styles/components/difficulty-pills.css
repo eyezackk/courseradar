@@ -1,0 +1,33 @@
+/* Difficulty pills */
+.difficulty-pills {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+
+.diff-pill {
+  width: 16px;
+  height: 5px;
+  border-radius: var(--radius-full);
+  background: var(--border);
+  transition: background var(--transition-base);
+}
+
+.diff-pill.filled {
+  background: var(--primary);
+}
+
+.diff-pill.filled.high {
+  background: var(--warning);
+}
+
+.diff-pill.filled.very-high {
+  background: var(--danger);
+}
+
+.diff-label {
+  font-size: var(--text-2xs);
+  color: var(--foreground-ghost);
+  margin-left: var(--space-3);
+  font-weight: 500;
+}
