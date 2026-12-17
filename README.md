@@ -63,6 +63,32 @@ If you set both keys, Anthropic is used first and OpenRouter is the fallback if 
 
 The backend has to be running or you'll just get errors in the popup. If you change the port, update it in `extension/src/shared/constants.js` and in `host_permissions` in `extension/manifest.json`.
 
+### MCP server
+
+The backend also ships an [MCP](https://modelcontextprotocol.io) server, so Claude Desktop, Copilot, Cursor etc. can look up courses directly. It talks over stdio and reuses the same services as the extension.
+
+| Tool | What it does | Needs LLM key |
+| --- | --- | --- |
+| `get_course_grades` | Grade distribution, pass rate and average per semester | no |
+| `analyze_course` | Summary, prerequisites and key topics from the official course page | yes |
+| `get_prerequisite_tree` | Full chain of required prerequisites | yes |
+
+All tools take `university` (`UiO` or `NTNU`) and `courseCode` (e.g. `IN2010`). Add it to your MCP client config:
+
+```json
+{
+  "mcpServers": {
+    "course-radar": {
+      "command": "node",
+      "args": ["--env-file=.env", "mcp.js"],
+      "cwd": "/absolute/path/to/course-radar/backend"
+    }
+  }
+}
+```
+
+Or run `npm run mcp` in `backend/` to try it by hand.
+
 ## How it works
 
 ```
