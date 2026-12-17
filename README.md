@@ -3,7 +3,7 @@
 </p>
 
 # CourseRadar
-Read more about it [here](https://github.com/eyezackk/courseradar)!
+Read more about it [here](https://eyezackk.github.io/courseradar/)!
 
 A Chrome extension that tells you what you're getting into before you sign up for a course. There's a small landing page in `docs/` too (open `docs/index.html`, or switch on GitHub Pages for the `/docs` folder).
 
