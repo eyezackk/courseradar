@@ -102,10 +102,3 @@ cd extension && npm test
 ```
 
 They cover the pure bits: grade maths, difficulty rating, course URL detection, the dependency graph layout, and the scraper's parsing. The UI itself isn't tested automatically.
-
-## Things to know
-
-- **Grades come from scraping.** Karakterweb has an official API but you have to ask for a key, so `/grades` reads the public course page instead. It works, but it will break if they change their site, and their terms say not to rebuild their service. Fine for personal use, but think twice before putting this on the Chrome Web Store. If the grade lookup fails, the popup says "Grades unavailable" and you still get the rest.
-- **Some courses have almost no reviews.** A "100% positive" from two answers doesn't mean much.
-- **UiO prerequisite chains are a bit hacky.** UiO course URLs include the department, which we don't know, so the backend just tries the common ones until one loads. Courses from less common departments might not resolve.
-- **The summaries are LLM output.** Double-check prerequisites against the official course page before you rely on them for your degree plan.
